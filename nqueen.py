@@ -1,4 +1,4 @@
-N = 8
+N = int(input("enter a number"));
 board = [[0 for _ in range(N)] for _ in range(N)]
 def is_safe(row, col):
     for i in range(row):

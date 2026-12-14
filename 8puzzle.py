@@ -1,12 +1,13 @@
-import heapq
 
-start = (1, 2, 3,
-         4, 0, 6,
-         7, 5, 8)
+import heapq
 
 goal = (1, 2, 3,
         4, 5, 6,
         7, 8, 0)
+
+print("Enter the initial state (0 represents blank):")
+
+start = tuple(map(int, input().split()))
 
 def heuristic(state):
     distance = 0
@@ -93,3 +94,5 @@ if path:
         print()
 else:
     print("No solution found")
+
+
